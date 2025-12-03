@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer components {
+  .btn{
+    @apply p-3 rounded-3xl bg-blue-300 cursor-pointer border-2 border-white;
+  }
+
+}
